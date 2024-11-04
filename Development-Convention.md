@@ -1,26 +1,26 @@
-## Naming
-#constants. 用单独的const class储存
+# Naming
+## constants. 用单独的const class储存
 Use uppercase letters with underscores. eg: MAX_ITEM_SAME_DUEDAY
 
-# enum 
+## enum 
 新建enum class 后缀不加enum, eg: DueDateSettingOption
 
-# 集合命名后缀
-加类型，如itemList,itemMap,itemSet
+## 集合命名后缀加类型
+如itemList,itemMap,itemSet
 Dictionary<string, int> wordMap = GetListMap(wordList);
 if the type is Dictionary, recommend to use "wordDict" and "GetListDict"
 
-# Test naming: Function..._Should..._When...
+## Test naming: Function..._Should..._When...
 eg: CreateItem_ShouldSetFewestTodoItemsDay_WhenUserProvidedDueDateIsNull
 
-# pr title:
+## pr title:
 （alias）（描述）
 eg: （Qtang5）Implement user story 2 & 3
 
-# commit message
+## commit message
 eg: feat: add modify func and ut
 
-## Best practice
+# Best practice
 1. 不要在循环里调用数据库
 
 2. 遵守架构图进行开发，特别是函数签名与架构图保持一致
