@@ -61,4 +61,4 @@ eg: feat: add modify func and ut
 
 4. loop优先使用linq
 
-5. 相近类型的class放在同一个folder里，如exception的类放在同一个exception folder
+5. 相近类型的class放在同一个folder里，如exception的类放在同一个exception folder （按后缀分）
