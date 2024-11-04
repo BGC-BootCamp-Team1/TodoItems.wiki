@@ -4,36 +4,36 @@ https://learn.microsoft.com/zh-cn/dotnet/csharp/fundamentals/coding-style/identi
 
 Angular：
 https://v17.angular.io/guide/styleguide#service-names
-### constants. 用单独的class储存
+### 1. constants. 用单独的class储存
 Use uppercase letters with underscores. eg: MAX_ITEM_SAME_DUEDAY
 
-### class内部
+### 2. class内部
 property 首字母大写
 
 field 下划线加首字母小写
 
-### enum 
+### 3. enum 
 新建enum class 后缀不加enum, eg: DueDateSettingOption
 
-### 集合命名后缀加类型
+### 4. 集合命名后缀加类型
 如itemList,itemMap,itemSet
 
 Dictionary<string, int> wordMap = GetListMap(wordList);
 
 if the type is Dictionary, recommend to use "wordDict" and "GetListDict"
 
-### Test naming: Function..._Should..._When...
+### 5. Test naming: Function..._Should..._When...
 eg: CreateItem_ShouldSetFewestTodoItemsDay_WhenUserProvidedDueDateIsNull
 
-### pr title:
+### 6. pr title:
 （alias）（描述）
 eg: （Qtang5）Implement user story 2 & 3
 
-### commit message
-eg: feat: add modify func and ut
+### 7. commit message
 
-除 fix：和 feat：之外，也可以使用其它提交类型，例如 @commitlint/config-conventional (基于 Angular 约定) 中推荐
-的 build:、chore:、ci：、docs:、style：、refactor:、perf：、test：，等等。
+https://www.conventionalcommits.org/zh-hans/v1.0.0/
+
+eg: feat: add modify func and ut
 
 。build:用于修改项目构建系统，例如修改依赖库、外部接口或者升级 Node 版本等；
 
@@ -51,7 +51,6 @@ eg: feat: add modify func and ut
 
 。test:用于修改测试用例，例如添加、删除、修改代码的测试用例等。
 
-https://www.conventionalcommits.org/zh-hans/v1.0.0/
 
 # Best practice
 1. 不要在循环里调用数据库
