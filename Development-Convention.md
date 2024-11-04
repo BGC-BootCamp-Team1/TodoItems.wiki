@@ -7,16 +7,20 @@ https://v17.angular.io/guide/styleguide#service-names
 ### 1. constants. 用单独的class储存
 Use uppercase letters with underscores. eg: MAX_ITEM_SAME_DUEDAY
 
-### 2. class内部
+### 2. 首字母大小写
 property 首字母大写
 
 field 下划线加首字母小写
+
+局部变量首字母小写
 
 ### 3. enum 
 新建enum class 后缀不加enum, eg: DueDateSettingOption
 
 ### 4. 集合命名后缀加类型
-如itemList,itemMap,itemSet
+如有区分变量类型的需要再对变量的类型在命名时体现
+
+如itemList, itemMap, itemSet
 
 Dictionary<string, int> wordMap = GetListMap(wordList);
 
