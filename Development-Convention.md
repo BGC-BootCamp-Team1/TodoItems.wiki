@@ -1,5 +1,6 @@
-# Naming
-constants. Use uppercase letters with underscores.
+## Naming
+#constants. 
+Use uppercase letters with underscores.
 集合命名后缀加类型，如itemList,itemMap,itemSet
 Dictionary<string, int> wordMap = GetListMap(wordList);
 if the type is Dictionary, recommend to use "wordDict" and "GetListDict"
