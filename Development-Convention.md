@@ -7,7 +7,9 @@ Use uppercase letters with underscores. eg: MAX_ITEM_SAME_DUEDAY
 
 ### 集合命名后缀加类型
 如itemList,itemMap,itemSet
+
 Dictionary<string, int> wordMap = GetListMap(wordList);
+
 if the type is Dictionary, recommend to use "wordDict" and "GetListDict"
 
 ### Test naming: Function..._Should..._When...
