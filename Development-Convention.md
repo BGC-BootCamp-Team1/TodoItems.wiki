@@ -21,6 +21,7 @@ eg: （Qtang5）Implement user story 2 & 3
 
 ### commit message
 eg: feat: add modify func and ut
+
 除 fix：和 feat：之外，也可以使用其它提交类型，例如 @commitlint/config-conventional (基于 Angular 约定) 中推荐
 的 build:、chore:、ci：、docs:、style：、refactor:、perf：、test：，等等。
 
