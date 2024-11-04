@@ -2,6 +2,10 @@
 ### constants. 用单独的const class储存
 Use uppercase letters with underscores. eg: MAX_ITEM_SAME_DUEDAY
 
+### class内部
+property 首字母大写
+field 下划线加小写
+
 ### enum 
 新建enum class 后缀不加enum, eg: DueDateSettingOption
 
