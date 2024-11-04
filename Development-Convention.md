@@ -31,6 +31,7 @@ eg: CreateItem_ShouldSetFewestTodoItemsDay_WhenUserProvidedDueDateIsNull
 
 ### 6. pr title:
 （alias）（描述）
+
 eg: （Qtang5）Implement user story 2 & 3
 
 ### 7. commit message
