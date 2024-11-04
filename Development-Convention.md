@@ -4,7 +4,7 @@ https://learn.microsoft.com/zh-cn/dotnet/csharp/fundamentals/coding-style/identi
 
 Angular：
 https://v17.angular.io/guide/styleguide#service-names
-### constants. 用单独的const class储存
+### constants. 用单独的class储存
 Use uppercase letters with underscores. eg: MAX_ITEM_SAME_DUEDAY
 
 ### class内部
